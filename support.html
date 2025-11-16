@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - X_Zone_Official</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #007AFF;
+            --secondary-color: #5856D6;
+            --text-color: #000000;
+            --bg-color: #FFFFFF;
+            --card-bg: #F2F2F7;
+            --border-color: #C7C7CC;
+            --accent-color: #FF2D55;
+            --success-color: #34C759;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            transition: all 0.3s ease;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            color: var(--secondary-color);
+        }
+
+        .last-updated {
+            color: #8E8E93;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+        }
+
+        .policy-section {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .policy-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .section-title {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title i {
+            font-size: 1.2rem;
+        }
+
+        .content-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .content-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .content-list li:last-child {
+            border-bottom: none;
+        }
+
+        .content-list li i {
+            color: var(--success-color);
+            margin-top: 4px;
+        }
+
+        .bangla-summary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .bangla-title {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contact-info {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .contact-info h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-button:hover {
+            background-color: var(--secondary-color);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            color: #8E8E93;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary-color);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: background-color 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: var(--secondary-color);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .policy-section {
+                padding: 20px;
+            }
+            
+            .logo {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <i class="fas fa-shield-alt logo-icon"></i>
+                X_Zone_Official
+            </div>
+            <h1>Privacy Policy</h1>
+            <div class="last-updated">
+                <i class="fas fa-clock"></i>
+                Last Updated:  November 2025
+            </div>
+        </div>
+
+        <div class="policy-section" id="info-collection">
+            <h2 class="section-title">
+                <i class="fas fa-database"></i>
+                1. Information Collection
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> <strong>Contact Information:</strong> Name, email address provided through support forms</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Usage Analytics:</strong> Download statistics and website interaction data</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Technical Data:</strong> Device information and access logs for service improvement</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Account Information:</strong> Username and preferences for personalized experience</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="data-purpose">
+            <h2 class="section-title">
+                <i class="fas fa-bullseye"></i>
+                2. Purpose of Data Collection
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> Software distribution and download services</li>
+                <li><i class="fas fa-check-circle"></i> Technical support and customer service</li>
+                <li><i class="fas fa-check-circle"></i> Website performance optimization</li>
+                <li><i class="fas fa-check-circle"></i> User experience enhancement</li>
+                <li><i class="fas fa-check-circle"></i> Product development and improvement</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="data-protection">
+            <h2 class="section-title">
+                <i class="fas fa-lock"></i>
+                3. Data Protection
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> Industry-standard encryption protocols</li>
+                <li><i class="fas fa-check-circle"></i> Secure HTTPS connections</li>
+                <li><i class="fas fa-check-circle"></i> Regular security assessments</li>
+                <li><i class="fas fa-check-circle"></i> Limited data access to authorized personnel only</li>
+                <li><i class="fas fa-check-circle"></i> Continuous monitoring for potential threats</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="user-rights">
+            <h2 class="section-title">
+                <i class="fas fa-user-shield"></i>
+                4. User Rights & Control
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> Access to personal information upon request</li>
+                <li><i class="fas fa-check-circle"></i> Data correction and update rights</li>
+                <li><i class="fas fa-check-circle"></i> Account and data deletion options</li>
+                <li><i class="fas fa-check-circle"></i> Consent withdrawal at any time</li>
+                <li><i class="fas fa-check-circle"></i> Export your data in readable format</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="third-party">
+            <h2 class="section-title">
+                <i class="fas fa-handshake"></i>
+                5. Third-Party Services
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> <strong>Firebase:</strong> Backend infrastructure and analytics</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Google Services:</strong> Font rendering and UI components</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Hosting Providers:</strong> Secure data storage solutions</li>
+                <li><i class="fas fa-check-circle"></i> <strong>Payment Processors:</strong> Secure transaction handling (if applicable)</li>
+            </ul>
+        </div>
+
+        <div class="policy-section" id="data-retention">
+            <h2 class="section-title">
+                <i class="fas fa-history"></i>
+                6. Data Retention
+            </h2>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> Personal data retained only as long as necessary</li>
+                <li><i class="fas fa-check-circle"></i> Automatic deletion of inactive accounts</li>
+                <li><i class="fas fa-check-circle"></i> Regular data cleanup procedures</li>
+                <li><i class="fas fa-check-circle"></i> Data anonymization for analytical purposes</li>
+            </ul>
+        </div>
+
+        <div class="bangla-summary" id="bangla-summary">
+            <h3 class="bangla-title">
+                <i class="fas fa-language"></i>
+                বাংলা সারসংক্ষেপ
+            </h3>
+            <ul class="content-list">
+                <li><i class="fas fa-check-circle"></i> শুধুমাত্র প্রয়োজনীয় তথ্য সংগ্রহ করা হয়</li>
+                <li><i class="fas fa-check-circle"></i> আপনার ডেটা সর্বোচ্চ সুরক্ষিত থাকে</li>
+                <li><i class="fas fa-check-circle"></i> কোনো স্প্যাম বা অনাকাঙ্ক্ষিত বিজ্ঞাপন নেই</li>
+                <li><i class="fas fa-check-circle"></i> যেকোনো সময় আপনার তথ্য মুছে ফেলার অনুরোধ করতে পারেন</li>
+                <li><i class="fas fa-check-circle"></i> তৃতীয় পক্ষের সাথে শেয়ার শুধুমাত্র প্রয়োজনীয় সার্ভিসের জন্য</li>
+                <li><i class="fas fa-check-circle"></i> আপনার ডেটা নিয়ন্ত্রণের সম্পূর্ণ অধিকার রয়েছে</li>
+            </ul>
+        </div>
+
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p><i class="fas fa-envelope"></i> Email: xzoneofficial654@gmail.com</p>
+            <p><i class="fas fa-clock"></i> Response Time: Within 24/7 hours</p>
+            <a href="mailto:xzoneofficial654@gmail.com" class="contact-button">
+                <i class="fas fa-paper-plane"></i> Contact Us
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 X_Zone_Official. All rights reserved.</p>
+            <p>This privacy policy may be updated periodically. Please check back for the latest version.</p>
+        </div>
+    </div>
+
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        // Back to top functionality
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('visible');
+            } else {
+                backToTopButton.classList.remove('visible');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
